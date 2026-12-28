@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BTCServer · Minecraft 玩家指南</title>
+<meta name="description" content="BTCServer 玩家手册，了解立直麻将、工厂生产、冒险物品与常用指令。">
+<link rel="icon" href="logo.svg"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body id="home">
+<header><div class="wrap"><a class="brand" href="#home"><img width="36" height="36" src="logo.svg" alt="">BTCServer</a><nav><a href="#home">首页</a><a href="#guide">玩法指南</a><a href="#commands">常用指令</a></nav><button class="start" data-id="0">新手入门 ↗</button></div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div class="tag">MINECRAFT &nbsp; JAVA EDITION</div>
+<h1 aria-label="BTCServer">BTCServer</h1>
+<p>探索地下城，搭建工厂，和朋友来一局立直麻将。</p>
+<div class="actions"><a class="primary" href="#guide">探索玩法 <span>↓</span></a><a href="#commands"><b>&gt;_</b> 常用指令</a></div>
+</div></section>
+<section class="wrap block" id="guide"><h2>玩法指南</h2>
+<div class="cards">
+<button data-id="1"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#249980" d="M3 2h14v16H3z"/><path fill="#a3ffdd" d="M3 1h13v15H3z"/><path fill="#fffcee" d="M4 1h11v13H4z"/><path fill="#e74945" fill-rule="evenodd" d="M9 3h2v2h3v6h-3v2H9v-2H6V5h3zM7 7v2h2V7zm4 0v2h2V7z"/></svg><strong>立直麻将</strong>三麻与四麻的入座、托管和投票规则。</button>
+<button data-id="2"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#aa6a40" d="M1 7h18v11H1z"/><path fill="#ffbe53" d="M1 7h18v3H1zm2-5h3v5H3zm5 0h3v5H8z"/><path fill="#ffe491" d="M2 1h5v2H2zm5 0h5v2H7zm6 5h2V4h3v4h-5z"/><path fill="#51353b" d="M3 12h3v3H3zm5 0h3v3H8zm5 0h4v6h-4z"/></svg><strong>工厂生产</strong>从图纸预览开始，了解采集器和核心零件。</button>
+<button data-id="3"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#735adb" d="M7 1h6v2h3v3h2v7h-3v3h-3v3H7v-2H4v-3H2V7h2V4h3z"/><path fill="#b4a0ff" d="M7 1h6v3h2v3h-3v6H9v3H6v-2H4V7h3z"/><path fill="#f4edff" d="M7 4h4v2H9v3H6V6h1z"/><path fill="#5842b8" d="M14 10h4v3h-3v3h-3v2H9v-3h3v-2h2z"/></svg><strong>物品图鉴</strong>认识地下城铜币、麻将纪念币和稀有图纸。</button>
+</div></section>
+<section class="wrap block" id="commands"><h2>常用指令</h2><div id="list"></div></section>
+</main>
+<footer class="wrap">BTCServer · 非 Minecraft 官方服务器，与 Mojang 或 Microsoft 无关联。<a href="#home">返回顶部 ↑</a></footer>
+<dialog aria-labelledby="title"><button aria-label="关闭" id="close">×</button><h2 id="title"></h2><div id="info"></div><button class="primary" id="go">查看常用指令 ↓</button></dialog>
+<div role="status"></div></body></html>
