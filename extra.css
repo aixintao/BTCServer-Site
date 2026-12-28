@@ -1,0 +1,20 @@
+nav a:first-child{color:inherit}nav a[aria-current],.inner a:not(.primary),time,#more{color:#ffca62}
+.banner{background:linear-gradient(90deg,#050b20df,transparent),url(lake.png) center 48%/cover;padding:64px 0}
+.banner h1{font-size:clamp(32px,5vw,66px);letter-spacing:0;text-shadow:0 3px #162448}
+.banner p{margin-bottom:0;text-shadow:0 2px 4px black}
+.inner>.wrap{max-width:920px}.inner .block>p,.inner p:not(.banner p),details{color:#bccbe2}
+.paper,details,.timeline article{background:#151f34;border:1px solid #2a3853;border-radius:10px;padding:22px 26px;line-height:1.9}
+.paper p{margin:0}.paper p+p{margin-top:12px}
+.atlas{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+summary{cursor:pointer;font-weight:bold;color:#fff}summary::marker{color:#ffca62}details[open] summary{margin-bottom:12px}
+.filters,.heading{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:24px 0}
+.heading{justify-content:space-between;margin-top:0}.heading h2{margin:0}
+.filters button,.inner input{border:1px solid #344360;border-radius:6px;padding:8px 16px;background:#111a2d;font-size:15px}
+.filters button[aria-pressed=true],.filters button:hover{color:#ffd07d;border-color:#ffca62;background:#292536}
+.inner input{width:100%;padding:14px;color:white}
+.timeline{border-left:2px solid #33405b;margin-left:7px;padding-left:26px}
+.timeline article{position:relative;margin-bottom:22px;color:#b7c7df}
+.timeline article:before{content:"";position:absolute;background:#ffca62;width:12px;height:12px;top:32px;left:-34px;box-shadow:0 0 0 5px #0c1221}
+.timeline h3{font-size:22px;color:white;margin-top:10px}
+#threads{margin:20px 0 30px;overflow-wrap:anywhere}#threads details{margin-bottom:10px}#threads p{white-space:pre-wrap}small{display:block;font-weight:400;color:#99abc6}
+@media(max-width:760px){header .wrap{height:auto;flex-wrap:wrap;padding:12px 0}nav{display:flex;order:3;width:100%;justify-content:space-between;gap:0;padding-top:12px;font-size:14px}.atlas{grid-template-columns:1fr}.banner{padding:40px 0}.filters{gap:6px}.filters button{padding:7px;font-size:13px}.heading .primary{padding:8px 12px;font-size:14px}.paper,details,.timeline article{padding:16px}.timeline h3{font-size:19px}.inner h2{font-size:23px}}

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BTCServer · 服务器开发日志</title>
+<meta name="description" content="BTCServer · 服务器开发日志">
+<link rel="icon" href="logo.svg"><link rel="stylesheet" href="style.css"><script defer src="forum.js"></script><link rel="stylesheet" href="extra.css"></head>
+<body id="home">
+<header><div class="wrap"><a class="brand" href="#home"><img width="36" height="36" src="logo.svg" alt="">BTCServer</a><nav><a href="index.html">首页</a><a href="world.html">世界观</a><a aria-current="page" href="log.html">开发日志</a><a href="forum.html">玩家论坛</a></nav><a class="start" href="index.html#guide">玩法指南 ↗</a></div></header>
+<main class="inner"><section class="banner"><div class="wrap"><div class="tag">DEVELOPMENT LOG</div><h1>服务器开发日志</h1><p>从传送门到麻将桌，记录每次玩法调整。</p></div></section>
+<div class="wrap block"><h2>开发记录</h2><p>日期对应开发记录或文档整理时间，实际开放内容以游戏内为准。</p>
+<div class="filters"><button aria-pressed="true">全部</button><button>立直麻将</button><button>地下城</button><button>世界规则</button></div>
+<div class="timeline">
+<article data-topic="立直麻将" id="mahjong"><time>2026-12-27</time> · 候选版 1.1.0<h3>立直麻将 · 离席后也能接着打</h3><p>临时离席或掉线时，系统会接手出牌。回到原来的椅子，右键就能继续。误关牌桌可以输入 /mj 恢复界面。</p><p>想提前结束半庄时，输入 /mj end 投票，再次输入可以撤回。只有在座真人全票同意才会结束，本局不结算。模组客户端还可以在松绿、樱粉和岩灰三种桌布间切换。</p><a href="index.html#commands">查看牌桌指令 →</a></article>
+<article data-topic="地下城" id="dungeon"><time>2026-08-14</time> · 开发记录<h3>地下城 · 从房间库到独立副本</h3><p>房间库按用途分成普通、精英和首领三类，副本可在独立空间中生成。这次还加入了副本选择菜单，调整了挑战失败后返回主城的流程，并处理了上次挑战留下的建筑残块。</p></article>
+<article data-topic="世界规则" id="portals"><time>2026-08-13</time> · 开发记录<h3>世界规则 · 主城传送门与出生保护</h3><p>地狱和末地有了各自独立的世界入口。主城新增出生保护，并修正了两座传送门扣除黑曜石和末影珍珠的逻辑。</p><a href="world.html">阅读世界设定 →</a></article>
+</div></div>
+</main>
+<footer class="wrap">BTCServer · 非 Minecraft 官方服务器，与 Mojang 或 Microsoft 无关联。<a href="#home">返回顶部 ↑</a></footer>
+
+<div role="status"></div></body></html>
