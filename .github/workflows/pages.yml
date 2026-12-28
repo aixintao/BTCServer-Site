@@ -1,0 +1,35 @@
+name: Publish player guide
+on:
+  push:
+    branches: [main]
+  issues:
+  issue_comment:
+    types: [created, deleted]
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: read
+  pages: write
+  id-token: write
+concurrency:
+  group: btc-pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: github-pages
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Prepare public pages and recent topics
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir public
+          cp index.html world.html log.html forum.html app.js forum.js style.css extra.css logo.svg lake.png .nojekyll public/
+          gh api "repos/$GITHUB_REPOSITORY/issues?state=all&sort=updated&per_page=100" --jq '[.[] | select(.pull_request == null) | {title,number,created_at,comments,user:{login:.user.login}}]' > public/topics.json
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - uses: actions/deploy-pages@v4
